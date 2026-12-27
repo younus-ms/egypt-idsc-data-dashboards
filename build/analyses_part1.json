@@ -1,0 +1,3812 @@
+[
+ {
+  "id": 1,
+  "section": "pop",
+  "t": {
+   "ar": "عدد السكان: من 2020 إلى 2025",
+   "en": "Population: 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "108.6 Thousand persons (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "101.5 Thousand persons (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+7.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+1.4%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (108.6 ÷ 101.5 − 1) × 100 = +7.0%؛ والمعدل السنوي المركب = ((108.6 ÷ 101.5)^(1÷5) − 1) × 100 = +1.4%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (108.6 ÷ 101.5 − 1) × 100 = +7.0%; CAGR = ((108.6 ÷ 101.5)^(1÷5) − 1) × 100 = +1.4%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Population انتقل من 101.5 إلى 108.6 Thousand persons بين 2020 و2025، بمعدل سنوي مركب +1.4%؛ وأعلى قيمة في السلسلة 108.6 (2025) وأدناها 57.0 (1994).",
+   "en": "Population moved from 101.5 to 108.6 Thousand persons between 2020 and 2025, a CAGR of +1.4%; the series peaks at 108.6 (2025) and bottoms at 57.0 (1994)."
+  },
+  "s": {
+   "ar": "IDSC — عدد السكان (الجهاز المركزى للتعبئة العامة والإحصاء)، 2020–2025",
+   "en": "IDSC — Population (source: Central Agency for Public Mobilization and Statistics (CAPMAS)), 2020–2025"
+  }
+ },
+ {
+  "id": 2,
+  "section": "growth",
+  "t": {
+   "ar": "معدل النمو الحقيقي للناتج المحلي الإجمالي: من 2021 إلى 2026",
+   "en": "Real GDP growth rate: 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "5.1  % (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "3.3  % (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+54.2%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+9.1%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (5.1 ÷ 3.3 − 1) × 100 = +54.2%؛ والمعدل السنوي المركب = ((5.1 ÷ 3.3)^(1÷5) − 1) × 100 = +9.1%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (5.1 ÷ 3.3 − 1) × 100 = +54.2%; CAGR = ((5.1 ÷ 3.3)^(1÷5) − 1) × 100 = +9.1%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Real GDP growth rate انتقل من 3.3 إلى 5.1  % بين 2021 و2026، بمعدل سنوي مركب +9.1%؛ وأعلى قيمة في السلسلة 9.8 (1984) وأدناها 1.1 (1991).",
+   "en": "Real GDP growth rate moved from 3.3 to 5.1  % between 2021 and 2026, a CAGR of +9.1%; the series peaks at 9.8 (1984) and bottoms at 1.1 (1991)."
+  },
+  "s": {
+   "ar": "IDSC — معدل النمو الحقيقي للناتج المحلي الإجمالي (وزارة التخطيط والتنمية الاقتصادية)، 2021–2026",
+   "en": "IDSC — Real GDP growth rate (source: Ministry of Planning and Economic Development ), 2021–2026"
+  }
+ },
+ {
+  "id": 3,
+  "section": "labour",
+  "t": {
+   "ar": "معدل البطالة: من 2020 إلى 2025",
+   "en": "Unemployment rate: 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "6.3  % (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "7.9  % (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "-20.3%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "-4.4%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (6.3 ÷ 7.9 − 1) × 100 = -20.3%؛ والمعدل السنوي المركب = ((6.3 ÷ 7.9)^(1÷5) − 1) × 100 = -4.4%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (6.3 ÷ 7.9 − 1) × 100 = -20.3%; CAGR = ((6.3 ÷ 7.9)^(1÷5) − 1) × 100 = -4.4%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Unemployment rate انتقل من 7.9 إلى 6.3  % بين 2020 و2025، بمعدل سنوي مركب -4.4%؛ وأعلى قيمة في السلسلة 13.2 (2013) وأدناها 6.3 (2025).",
+   "en": "Unemployment rate moved from 7.9 to 6.3  % between 2020 and 2025, a CAGR of -4.4%; the series peaks at 13.2 (2013) and bottoms at 6.3 (2025)."
+  },
+  "s": {
+   "ar": "IDSC — معدل البطالة (الجهاز المركزى للتعبئة العامة والإحصاء)، 2020–2025",
+   "en": "IDSC — Unemployment rate (source: Central Agency for Public Mobilization and Statistics (CAPMAS)), 2020–2025"
+  }
+ },
+ {
+  "id": 4,
+  "section": "growth",
+  "t": {
+   "ar": "معدل الاستثمار كنسبة من الناتج المحلي: من 2021 إلى 2026",
+   "en": "Investment rate (% of GDP): 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "14.0  % (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "18.2  % (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "-23.1%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "-5.1%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (14.0 ÷ 18.2 − 1) × 100 = -23.1%؛ والمعدل السنوي المركب = ((14.0 ÷ 18.2)^(1÷5) − 1) × 100 = -5.1%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (14.0 ÷ 18.2 − 1) × 100 = -23.1%; CAGR = ((14.0 ÷ 18.2)^(1÷5) − 1) × 100 = -5.1%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Investment rate (% of GDP) انتقل من 18.2 إلى 14.0  % بين 2021 و2026، بمعدل سنوي مركب -5.1%؛ وأعلى قيمة في السلسلة 33.1 (1988) وأدناها 12.9 (2025).",
+   "en": "Investment rate (% of GDP) moved from 18.2 to 14.0  % between 2021 and 2026, a CAGR of -5.1%; the series peaks at 33.1 (1988) and bottoms at 12.9 (2025)."
+  },
+  "s": {
+   "ar": "IDSC — معدل الاستثمار كنسبة من الناتج المحلي (وزارة التخطيط والتنمية الاقتصادية)، 2021–2026",
+   "en": "IDSC — Investment rate (% of GDP) (source: Ministry of Planning and Economic Development ), 2021–2026"
+  }
+ },
+ {
+  "id": 5,
+  "section": "growth",
+  "t": {
+   "ar": "نسبة مساهمة القطاع الخاص في الناتج المحلي: من 2011 إلى 2026",
+   "en": "Private sector share of GDP: 2011 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "79.9  % (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "62.3  % (2011)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+28.3%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+1.7%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (79.9 ÷ 62.3 − 1) × 100 = +28.3%؛ والمعدل السنوي المركب = ((79.9 ÷ 62.3)^(1÷15) − 1) × 100 = +1.7%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (79.9 ÷ 62.3 − 1) × 100 = +28.3%; CAGR = ((79.9 ÷ 62.3)^(1÷15) − 1) × 100 = +1.7%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Private sector share of GDP انتقل من 62.3 إلى 79.9  % بين 2011 و2026، بمعدل سنوي مركب +1.7%؛ وأعلى قيمة في السلسلة 79.9 (2026) وأدناها 53.5 (1982).",
+   "en": "Private sector share of GDP moved from 62.3 to 79.9  % between 2011 and 2026, a CAGR of +1.7%; the series peaks at 79.9 (2026) and bottoms at 53.5 (1982)."
+  },
+  "s": {
+   "ar": "IDSC — نسبة مساهمة القطاع الخاص في الناتج المحلي (وزارة التخطيط والتنمية الاقتصادية)، 2011–2026",
+   "en": "IDSC — Private sector share of GDP (source: Ministry of Planning and Economic Development ), 2011–2026"
+  }
+ },
+ {
+  "id": 6,
+  "section": "external",
+  "t": {
+   "ar": "نسبة تغطية الصادرات السلعية للواردات: من 2021 إلى 2026",
+   "en": "Export/import coverage ratio: 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "40.4  % (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "40.5  % (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "-0.2%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "-0.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (40.4 ÷ 40.5 − 1) × 100 = -0.2%؛ والمعدل السنوي المركب = ((40.4 ÷ 40.5)^(1÷5) − 1) × 100 = -0.0%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (40.4 ÷ 40.5 − 1) × 100 = -0.2%; CAGR = ((40.4 ÷ 40.5)^(1÷5) − 1) × 100 = -0.0%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Export/import coverage ratio انتقل من 40.5 إلى 40.4  % بين 2021 و2026، بمعدل سنوي مركب -0.0%؛ وأعلى قيمة في السلسلة 60.6 (2006) وأدناها 32.6 (2016).",
+   "en": "Export/import coverage ratio moved from 40.5 to 40.4  % between 2021 and 2026, a CAGR of -0.0%; the series peaks at 60.6 (2006) and bottoms at 32.6 (2016)."
+  },
+  "s": {
+   "ar": "IDSC — نسبة تغطية الصادرات السلعية للواردات (البنك المركزى المصرى)، 2021–2026",
+   "en": "IDSC — Export/import coverage ratio (source: Central Bank of Egypt), 2021–2026"
+  }
+ },
+ {
+  "id": 7,
+  "section": "external",
+  "t": {
+   "ar": "الميزان التجاري كنسبة من الناتج المحلي الإجمالي: من 2021 إلى 2026",
+   "en": "Trade balance (% of GDP): 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "-14.9  % (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "-9.9  % (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+50.5%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "—",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (-14.9 ÷ -9.9 − 1) × 100 = +50.5%؛ والمعدل السنوي المركب = ((-14.9 ÷ -9.9)^(1÷5) − 1) × 100 = —",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (-14.9 ÷ -9.9 − 1) × 100 = +50.5%; CAGR = ((-14.9 ÷ -9.9)^(1÷5) − 1) × 100 = —"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Trade balance (% of GDP) انتقل من -9.9 إلى -14.9  % بين 2021 و2026، بمعدل سنوي مركب —؛ وأعلى قيمة في السلسلة -7.7 (2023) وأدناها -15.9 (2017).",
+   "en": "Trade balance (% of GDP) moved from -9.9 to -14.9  % between 2021 and 2026, a CAGR of —; the series peaks at -7.7 (2023) and bottoms at -15.9 (2017)."
+  },
+  "s": {
+   "ar": "IDSC — الميزان التجاري كنسبة من الناتج المحلي الإجمالي (البنك المركزى المصرى)، 2021–2026",
+   "en": "IDSC — Trade balance (% of GDP) (source: Central Bank of Egypt), 2021–2026"
+  }
+ },
+ {
+  "id": 8,
+  "section": "external",
+  "t": {
+   "ar": "الميزان الكلي كنسبة من الناتج المحلي الإجمالي: من 2021 إلى 2026",
+   "en": "Overall balance (% of GDP): 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "0.6  % (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "0.4  % (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+50.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+8.4%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (0.6 ÷ 0.4 − 1) × 100 = +50.0%؛ والمعدل السنوي المركب = ((0.6 ÷ 0.4)^(1÷5) − 1) × 100 = +8.4%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (0.6 ÷ 0.4 − 1) × 100 = +50.0%; CAGR = ((0.6 ÷ 0.4)^(1÷5) − 1) × 100 = +8.4%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Overall balance (% of GDP) انتقل من 0.4 إلى 0.6  % بين 2021 و2026، بمعدل سنوي مركب +8.4%؛ وأعلى قيمة في السلسلة 5.8 (2017) وأدناها -4.1 (2011).",
+   "en": "Overall balance (% of GDP) moved from 0.4 to 0.6  % between 2021 and 2026, a CAGR of +8.4%; the series peaks at 5.8 (2017) and bottoms at -4.1 (2011)."
+  },
+  "s": {
+   "ar": "IDSC — الميزان الكلي كنسبة من الناتج المحلي الإجمالي (البنك المركزى المصرى)، 2021–2026",
+   "en": "IDSC — Overall balance (% of GDP) (source: Central Bank of Egypt), 2021–2026"
+  }
+ },
+ {
+  "id": 9,
+  "section": "external",
+  "t": {
+   "ar": "صافي الاستثمار الأجنبي المباشر كنسبة من الناتج: من 2021 إلى 2026",
+   "en": "Net FDI (% of GDP): 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "4.1  % (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "1.2  % (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+241.7%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+27.9%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (4.1 ÷ 1.2 − 1) × 100 = +241.7%؛ والمعدل السنوي المركب = ((4.1 ÷ 1.2)^(1÷5) − 1) × 100 = +27.9%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (4.1 ÷ 1.2 − 1) × 100 = +241.7%; CAGR = ((4.1 ÷ 1.2)^(1÷5) − 1) × 100 = +27.9%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Net FDI (% of GDP) انتقل من 1.2 إلى 4.1  % بين 2021 و2026، بمعدل سنوي مركب +27.9%؛ وأعلى قيمة في السلسلة 11.7 (2024) وأدناها 0.5 (2001).",
+   "en": "Net FDI (% of GDP) moved from 1.2 to 4.1  % between 2021 and 2026, a CAGR of +27.9%; the series peaks at 11.7 (2024) and bottoms at 0.5 (2001)."
+  },
+  "s": {
+   "ar": "IDSC — صافي الاستثمار الأجنبي المباشر كنسبة من الناتج (البنك المركزى المصرى)، 2021–2026",
+   "en": "IDSC — Net FDI (% of GDP) (source: Central Bank of Egypt), 2021–2026"
+  }
+ },
+ {
+  "id": 10,
+  "section": "external",
+  "t": {
+   "ar": "نسبة الدين الخارجي إلى الناتج المحلي: من 2020 إلى 2025",
+   "en": "External debt (% of GDP): 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "44.2  % (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "32.3  % (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+36.8%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+6.5%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (44.2 ÷ 32.3 − 1) × 100 = +36.8%؛ والمعدل السنوي المركب = ((44.2 ÷ 32.3)^(1÷5) − 1) × 100 = +6.5%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (44.2 ÷ 32.3 − 1) × 100 = +36.8%; CAGR = ((44.2 ÷ 32.3)^(1÷5) − 1) × 100 = +6.5%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر External debt (% of GDP) انتقل من 32.3 إلى 44.2  % بين 2020 و2025، بمعدل سنوي مركب +6.5%؛ وأعلى قيمة في السلسلة 44.2 (2025) وأدناها 12.4 (2012).",
+   "en": "External debt (% of GDP) moved from 32.3 to 44.2  % between 2020 and 2025, a CAGR of +6.5%; the series peaks at 44.2 (2025) and bottoms at 12.4 (2012)."
+  },
+  "s": {
+   "ar": "IDSC — نسبة الدين الخارجي إلى الناتج المحلي (البنك المركزى المصرى)، 2020–2025",
+   "en": "IDSC — External debt (% of GDP) (source: Central Bank of Egypt), 2020–2025"
+  }
+ },
+ {
+  "id": 11,
+  "section": "growth",
+  "t": {
+   "ar": "الادخار المحلى كنسبة من الناتج المحلى الإجمالي: من 2021 إلى 2026",
+   "en": "Domestic saving (% of GDP): 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "2.9  % (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "9.5  % (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "-69.5%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "-21.1%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (2.9 ÷ 9.5 − 1) × 100 = -69.5%؛ والمعدل السنوي المركب = ((2.9 ÷ 9.5)^(1÷5) − 1) × 100 = -21.1%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (2.9 ÷ 9.5 − 1) × 100 = -69.5%; CAGR = ((2.9 ÷ 9.5)^(1÷5) − 1) × 100 = -21.1%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Domestic saving (% of GDP) انتقل من 9.5 إلى 2.9  % بين 2021 و2026، بمعدل سنوي مركب -21.1%؛ وأعلى قيمة في السلسلة 17.1 (2006) وأدناها 2.9 (2026).",
+   "en": "Domestic saving (% of GDP) moved from 9.5 to 2.9  % between 2021 and 2026, a CAGR of -21.1%; the series peaks at 17.1 (2006) and bottoms at 2.9 (2026)."
+  },
+  "s": {
+   "ar": "IDSC — الادخار المحلى كنسبة من الناتج المحلى الإجمالي (وزارة التخطيط والتنمية الاقتصادية)، 2021–2026",
+   "en": "IDSC — Domestic saving (% of GDP) (source: Ministry of Planning and Economic Development ), 2021–2026"
+  }
+ },
+ {
+  "id": 12,
+  "section": "growth",
+  "t": {
+   "ar": "قيمة الاستثمارات العامة المنفذة بالأسعار الجارية: من 2022 إلى 2027",
+   "en": "Public investment executed (current prices): 2022 to 2027"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "1,560 Billion L.E (2027)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "850.3 Billion L.E (2022)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+83.5%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+12.9%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (1,560 ÷ 850.3 − 1) × 100 = +83.5%؛ والمعدل السنوي المركب = ((1,560 ÷ 850.3)^(1÷5) − 1) × 100 = +12.9%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (1,560 ÷ 850.3 − 1) × 100 = +83.5%; CAGR = ((1,560 ÷ 850.3)^(1÷5) − 1) × 100 = +12.9%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Public investment executed (current prices) انتقل من 850.3 إلى 1,560 Billion L.E بين 2022 و2027، بمعدل سنوي مركب +12.9%؛ وأعلى قيمة في السلسلة 1,560 (2027) وأدناها 34.5 (2003).",
+   "en": "Public investment executed (current prices) moved from 850.3 to 1,560 Billion L.E between 2022 and 2027, a CAGR of +12.9%; the series peaks at 1,560 (2027) and bottoms at 34.5 (2003)."
+  },
+  "s": {
+   "ar": "IDSC — قيمة الاستثمارات العامة المنفذة بالأسعار الجارية (وزارة التخطيط والتنمية الاقتصادية)، 2022–2027",
+   "en": "IDSC — Public investment executed (current prices) (source: Ministry of Planning and Economic Development ), 2022–2027"
+  }
+ },
+ {
+  "id": 13,
+  "section": "external",
+  "t": {
+   "ar": "متحصلات رسوم المرور بقناة السويس: من 2021 إلى 2026",
+   "en": "Suez Canal transit receipts: 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "4.4 Billion Dollar (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "5.9 Billion Dollar (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "-25.6%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "-5.8%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (4.4 ÷ 5.9 − 1) × 100 = -25.6%؛ والمعدل السنوي المركب = ((4.4 ÷ 5.9)^(1÷5) − 1) × 100 = -5.8%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (4.4 ÷ 5.9 − 1) × 100 = -25.6%; CAGR = ((4.4 ÷ 5.9)^(1÷5) − 1) × 100 = -5.8%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Suez Canal transit receipts انتقل من 5.9 إلى 4.4 Billion Dollar بين 2021 و2026، بمعدل سنوي مركب -5.8%؛ وأعلى قيمة في السلسلة 8.8 (2023) وأدناها 1.7 (1991).",
+   "en": "Suez Canal transit receipts moved from 5.9 to 4.4 Billion Dollar between 2021 and 2026, a CAGR of -5.8%; the series peaks at 8.8 (2023) and bottoms at 1.7 (1991)."
+  },
+  "s": {
+   "ar": "IDSC — متحصلات رسوم المرور بقناة السويس (البنك المركزى المصرى)، 2021–2026",
+   "en": "IDSC — Suez Canal transit receipts (source: Central Bank of Egypt), 2021–2026"
+  }
+ },
+ {
+  "id": 14,
+  "section": "external",
+  "t": {
+   "ar": "متحصلات السفر بميزان المدفوعات: من 2021 إلى 2026",
+   "en": "Travel receipts (BoP): 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "18.4 Billion Dollar (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "4.9 Billion Dollar (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+279.3%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+30.6%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (18.4 ÷ 4.9 − 1) × 100 = +279.3%؛ والمعدل السنوي المركب = ((18.4 ÷ 4.9)^(1÷5) − 1) × 100 = +30.6%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (18.4 ÷ 4.9 − 1) × 100 = +279.3%; CAGR = ((18.4 ÷ 4.9)^(1÷5) − 1) × 100 = +30.6%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Travel receipts (BoP) انتقل من 4.9 إلى 18.4 Billion Dollar بين 2021 و2026، بمعدل سنوي مركب +30.6%؛ وأعلى قيمة في السلسلة 18.4 (2026) وأدناها 0.3 (1982).",
+   "en": "Travel receipts (BoP) moved from 4.9 to 18.4 Billion Dollar between 2021 and 2026, a CAGR of +30.6%; the series peaks at 18.4 (2026) and bottoms at 0.3 (1982)."
+  },
+  "s": {
+   "ar": "IDSC — متحصلات السفر بميزان المدفوعات (البنك المركزى المصرى)، 2021–2026",
+   "en": "IDSC — Travel receipts (BoP) (source: Central Bank of Egypt), 2021–2026"
+  }
+ },
+ {
+  "id": 15,
+  "section": "external",
+  "t": {
+   "ar": "قيمة تحويلات المصريين العاملين بالخارج: من 2021 إلى 2026",
+   "en": "Remittances of Egyptians abroad: 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "47.3 Billion Dollar (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "31.4 Billion Dollar (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+50.5%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+8.5%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (47.3 ÷ 31.4 − 1) × 100 = +50.5%؛ والمعدل السنوي المركب = ((47.3 ÷ 31.4)^(1÷5) − 1) × 100 = +8.5%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (47.3 ÷ 31.4 − 1) × 100 = +50.5%; CAGR = ((47.3 ÷ 31.4)^(1÷5) − 1) × 100 = +8.5%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Remittances of Egyptians abroad انتقل من 31.4 إلى 47.3 Billion Dollar بين 2021 و2026، بمعدل سنوي مركب +8.5%؛ وأعلى قيمة في السلسلة 47.3 (2026) وأدناها 1.4 (1991).",
+   "en": "Remittances of Egyptians abroad moved from 31.4 to 47.3 Billion Dollar between 2021 and 2026, a CAGR of +8.5%; the series peaks at 47.3 (2026) and bottoms at 1.4 (1991)."
+  },
+  "s": {
+   "ar": "IDSC — قيمة تحويلات المصريين العاملين بالخارج (البنك المركزى المصرى)، 2021–2026",
+   "en": "IDSC — Remittances of Egyptians abroad (source: Central Bank of Egypt), 2021–2026"
+  }
+ },
+ {
+  "id": 16,
+  "section": "money",
+  "t": {
+   "ar": "صافي الاحتياطيات الدولية لدى البنك المركزي المصري: من 2021 إلى 2026",
+   "en": "Net international reserves (CBE): 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "55.1 Billion Dollar (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "40.6 Billion Dollar (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+35.7%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+6.3%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (55.1 ÷ 40.6 − 1) × 100 = +35.7%؛ والمعدل السنوي المركب = ((55.1 ÷ 40.6)^(1÷5) − 1) × 100 = +6.3%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (55.1 ÷ 40.6 − 1) × 100 = +35.7%; CAGR = ((55.1 ÷ 40.6)^(1÷5) − 1) × 100 = +6.3%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Net international reserves (CBE) انتقل من 40.6 إلى 55.1 Billion Dollar بين 2021 و2026، بمعدل سنوي مركب +6.3%؛ وأعلى قيمة في السلسلة 55.1 (2026) وأدناها 6.5 (1991).",
+   "en": "Net international reserves (CBE) moved from 40.6 to 55.1 Billion Dollar between 2021 and 2026, a CAGR of +6.3%; the series peaks at 55.1 (2026) and bottoms at 6.5 (1991)."
+  },
+  "s": {
+   "ar": "IDSC — صافي الاحتياطيات الدولية لدى البنك المركزي المصري (البنك المركزى المصرى)، 2021–2026",
+   "en": "IDSC — Net international reserves (CBE) (source: Central Bank of Egypt), 2021–2026"
+  }
+ },
+ {
+  "id": 17,
+  "section": "external",
+  "t": {
+   "ar": "الدين الخارجي: من 2020 إلى 2025",
+   "en": "External debt: 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "161.2 Billion Dollar (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "123.5 Billion Dollar (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+30.6%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+5.5%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (161.2 ÷ 123.5 − 1) × 100 = +30.6%؛ والمعدل السنوي المركب = ((161.2 ÷ 123.5)^(1÷5) − 1) × 100 = +5.5%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (161.2 ÷ 123.5 − 1) × 100 = +30.6%; CAGR = ((161.2 ÷ 123.5)^(1÷5) − 1) × 100 = +5.5%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر External debt انتقل من 123.5 إلى 161.2 Billion Dollar بين 2020 و2025، بمعدل سنوي مركب +5.5%؛ وأعلى قيمة في السلسلة 164.7 (2023) وأدناها 26.6 (2001).",
+   "en": "External debt moved from 123.5 to 161.2 Billion Dollar between 2020 and 2025, a CAGR of +5.5%; the series peaks at 164.7 (2023) and bottoms at 26.6 (2001)."
+  },
+  "s": {
+   "ar": "IDSC — الدين الخارجي (البنك المركزى المصرى)، 2020–2025",
+   "en": "IDSC — External debt (source: Central Bank of Egypt), 2020–2025"
+  }
+ },
+ {
+  "id": 18,
+  "section": "external",
+  "t": {
+   "ar": "صافي الاستثمار الأجنبي المباشر في مصر: من 2021 إلى 2026",
+   "en": "Net FDI in Egypt: 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "18.0 Million Dollar (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "5.2 Million Dollar (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+245.2%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+28.1%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (18.0 ÷ 5.2 − 1) × 100 = +245.2%؛ والمعدل السنوي المركب = ((18.0 ÷ 5.2)^(1÷5) − 1) × 100 = +28.1%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (18.0 ÷ 5.2 − 1) × 100 = +245.2%; CAGR = ((18.0 ÷ 5.2)^(1÷5) − 1) × 100 = +28.1%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Net FDI in Egypt انتقل من 5.2 إلى 18.0 Million Dollar بين 2021 و2026، بمعدل سنوي مركب +28.1%؛ وأعلى قيمة في السلسلة 46.1 (2024) وأدناها 0.4 (2004).",
+   "en": "Net FDI in Egypt moved from 5.2 to 18.0 Million Dollar between 2021 and 2026, a CAGR of +28.1%; the series peaks at 46.1 (2024) and bottoms at 0.4 (2004)."
+  },
+  "s": {
+   "ar": "IDSC — صافي الاستثمار الأجنبي المباشر في مصر (البنك المركزى المصرى)، 2021–2026",
+   "en": "IDSC — Net FDI in Egypt (source: Central Bank of Egypt), 2021–2026"
+  }
+ },
+ {
+  "id": 19,
+  "section": "money",
+  "t": {
+   "ar": "عدد البنوك العاملة في مصر: من 2021 إلى 2026",
+   "en": "Banks operating in Egypt: 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "36.0  Bank (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "38.0  Bank (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "-5.3%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "-1.1%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (36.0 ÷ 38.0 − 1) × 100 = -5.3%؛ والمعدل السنوي المركب = ((36.0 ÷ 38.0)^(1÷5) − 1) × 100 = -1.1%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (36.0 ÷ 38.0 − 1) × 100 = -5.3%; CAGR = ((36.0 ÷ 38.0)^(1÷5) − 1) × 100 = -1.1%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Banks operating in Egypt انتقل من 38.0 إلى 36.0  Bank بين 2021 و2026، بمعدل سنوي مركب -1.1%؛ وأعلى قيمة في السلسلة 81.0 (1991) وأدناها 36.0 (2023).",
+   "en": "Banks operating in Egypt moved from 38.0 to 36.0  Bank between 2021 and 2026, a CAGR of -1.1%; the series peaks at 81.0 (1991) and bottoms at 36.0 (2023)."
+  },
+  "s": {
+   "ar": "IDSC — عدد البنوك العاملة في مصر (البنك المركزى المصرى)، 2021–2026",
+   "en": "IDSC — Banks operating in Egypt (source: Central Bank of Egypt), 2021–2026"
+  }
+ },
+ {
+  "id": 20,
+  "section": "agriculture",
+  "t": {
+   "ar": "المساحة المحصولية: من 2020 إلى 2025",
+   "en": "Crop area: 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "17.5 Million Feddan (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "16.3 Million Feddan (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+7.5%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+1.4%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (17.5 ÷ 16.3 − 1) × 100 = +7.5%؛ والمعدل السنوي المركب = ((17.5 ÷ 16.3)^(1÷5) − 1) × 100 = +1.4%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (17.5 ÷ 16.3 − 1) × 100 = +7.5%; CAGR = ((17.5 ÷ 16.3)^(1÷5) − 1) × 100 = +1.4%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Crop area انتقل من 16.3 إلى 17.5 Million Feddan بين 2020 و2025، بمعدل سنوي مركب +1.4%؛ وأعلى قيمة في السلسلة 17.5 (2025) وأدناها 11.0 (1984).",
+   "en": "Crop area moved from 16.3 to 17.5 Million Feddan between 2020 and 2025, a CAGR of +1.4%; the series peaks at 17.5 (2025) and bottoms at 11.0 (1984)."
+  },
+  "s": {
+   "ar": "IDSC — المساحة المحصولية (وزارة الزراعة وإستصلاح الأراضى)، 2020–2025",
+   "en": "IDSC — Crop area (source: Ministry of Agriculture and Land Reclamation), 2020–2025"
+  }
+ },
+ {
+  "id": 21,
+  "section": "agriculture",
+  "t": {
+   "ar": "المساحة المنزرعة: من 2020 إلى 2025",
+   "en": "Cultivated area: 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "10.5 Million Feddan (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "9.5 Million Feddan (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+10.7%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+2.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (10.5 ÷ 9.5 − 1) × 100 = +10.7%؛ والمعدل السنوي المركب = ((10.5 ÷ 9.5)^(1÷5) − 1) × 100 = +2.0%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (10.5 ÷ 9.5 − 1) × 100 = +10.7%; CAGR = ((10.5 ÷ 9.5)^(1÷5) − 1) × 100 = +2.0%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Cultivated area انتقل من 9.5 إلى 10.5 Million Feddan بين 2020 و2025، بمعدل سنوي مركب +2.0%؛ وأعلى قيمة في السلسلة 10.5 (2025) وأدناها 5.8 (1984).",
+   "en": "Cultivated area moved from 9.5 to 10.5 Million Feddan between 2020 and 2025, a CAGR of +2.0%; the series peaks at 10.5 (2025) and bottoms at 5.8 (1984)."
+  },
+  "s": {
+   "ar": "IDSC — المساحة المنزرعة (وزارة الزراعة وإستصلاح الأراضى)، 2020–2025",
+   "en": "IDSC — Cultivated area (source: Ministry of Agriculture and Land Reclamation), 2020–2025"
+  }
+ },
+ {
+  "id": 22,
+  "section": "culture",
+  "t": {
+   "ar": "عدد متاحف الآثار: من 2020 إلى 2025",
+   "en": "Antiquities museums: 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "30.0  Museum (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "30.0  Museum (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+0.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+0.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (30.0 ÷ 30.0 − 1) × 100 = +0.0%؛ والمعدل السنوي المركب = ((30.0 ÷ 30.0)^(1÷5) − 1) × 100 = +0.0%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (30.0 ÷ 30.0 − 1) × 100 = +0.0%; CAGR = ((30.0 ÷ 30.0)^(1÷5) − 1) × 100 = +0.0%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Antiquities museums انتقل من 30.0 إلى 30.0  Museum بين 2020 و2025، بمعدل سنوي مركب +0.0%؛ وأعلى قيمة في السلسلة 54.0 (2017) وأدناها 30.0 (2020).",
+   "en": "Antiquities museums moved from 30.0 to 30.0  Museum between 2020 and 2025, a CAGR of +0.0%; the series peaks at 54.0 (2017) and bottoms at 30.0 (2020)."
+  },
+  "s": {
+   "ar": "IDSC — عدد متاحف الآثار (المجلس الأعلى لأثار)، 2020–2025",
+   "en": "IDSC — Antiquities museums (source: المجلس الأعلى لأثار), 2020–2025"
+  }
+ },
+ {
+  "id": 23,
+  "section": "transport",
+  "t": {
+   "ar": "عدد المطارات المدنية: من 2021 إلى 2026",
+   "en": "Civil airports: 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "23.0  Airport (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "25.0  Airport (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "-8.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "-1.7%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (23.0 ÷ 25.0 − 1) × 100 = -8.0%؛ والمعدل السنوي المركب = ((23.0 ÷ 25.0)^(1÷5) − 1) × 100 = -1.7%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (23.0 ÷ 25.0 − 1) × 100 = -8.0%; CAGR = ((23.0 ÷ 25.0)^(1÷5) − 1) × 100 = -1.7%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Civil airports انتقل من 25.0 إلى 23.0  Airport بين 2021 و2026، بمعدل سنوي مركب -1.7%؛ وأعلى قيمة في السلسلة 25.0 (2021) وأدناها 22.0 (2014).",
+   "en": "Civil airports moved from 25.0 to 23.0  Airport between 2021 and 2026, a CAGR of -1.7%; the series peaks at 25.0 (2021) and bottoms at 22.0 (2014)."
+  },
+  "s": {
+   "ar": "IDSC — عدد المطارات المدنية (وزارة الطيران المدنى)، 2021–2026",
+   "en": "IDSC — Civil airports (source: Ministry of Civil Aviation ), 2021–2026"
+  }
+ },
+ {
+  "id": 24,
+  "section": "transport",
+  "t": {
+   "ar": "عدد مكاتب البريد العاملة: من 2020 إلى 2025",
+   "en": "Operating post offices: 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "4,662  Office (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "4,026  Office (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+15.8%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+3.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (4,662 ÷ 4,026 − 1) × 100 = +15.8%؛ والمعدل السنوي المركب = ((4,662 ÷ 4,026)^(1÷5) − 1) × 100 = +3.0%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (4,662 ÷ 4,026 − 1) × 100 = +15.8%; CAGR = ((4,662 ÷ 4,026)^(1÷5) − 1) × 100 = +3.0%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Operating post offices انتقل من 4,026 إلى 4,662  Office بين 2020 و2025، بمعدل سنوي مركب +3.0%؛ وأعلى قيمة في السلسلة 5,517 (2007) وأدناها 2,472 (1993).",
+   "en": "Operating post offices moved from 4,026 to 4,662  Office between 2020 and 2025, a CAGR of +3.0%; the series peaks at 5,517 (2007) and bottoms at 2,472 (1993)."
+  },
+  "s": {
+   "ar": "IDSC — عدد مكاتب البريد العاملة (وزارة الإتصالات وتكنولوجيا المعلومات)، 2020–2025",
+   "en": "IDSC — Operating post offices (source: Ministry of Communication and Information Technology), 2020–2025"
+  }
+ },
+ {
+  "id": 25,
+  "section": "labour",
+  "t": {
+   "ar": "قوة العمل (15 سنة فأكثر): من 2020 إلى 2025",
+   "en": "Labour force (15+): 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "34.2 Million persons (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "28.5 Million persons (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+20.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+3.7%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (34.2 ÷ 28.5 − 1) × 100 = +20.0%؛ والمعدل السنوي المركب = ((34.2 ÷ 28.5)^(1÷5) − 1) × 100 = +3.7%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (34.2 ÷ 28.5 − 1) × 100 = +20.0%; CAGR = ((34.2 ÷ 28.5)^(1÷5) − 1) × 100 = +3.7%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Labour force (15+) انتقل من 28.5 إلى 34.2 Million persons بين 2020 و2025، بمعدل سنوي مركب +3.7%؛ وأعلى قيمة في السلسلة 34.2 (2025) وأدناها 15.4 (1992).",
+   "en": "Labour force (15+) moved from 28.5 to 34.2 Million persons between 2020 and 2025, a CAGR of +3.7%; the series peaks at 34.2 (2025) and bottoms at 15.4 (1992)."
+  },
+  "s": {
+   "ar": "IDSC — قوة العمل (15 سنة فأكثر) (الجهاز المركزى للتعبئة العامة والإحصاء)، 2020–2025",
+   "en": "IDSC — Labour force (15+) (source: Central Agency for Public Mobilization and Statistics (CAPMAS)), 2020–2025"
+  }
+ },
+ {
+  "id": 26,
+  "section": "labour",
+  "t": {
+   "ar": "عدد المشتغلين (15 سنة فأكثر): من 2020 إلى 2025",
+   "en": "Employed persons (15+): 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "32.0 Million employed persons (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "26.2 Million employed persons (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+22.2%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+4.1%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (32.0 ÷ 26.2 − 1) × 100 = +22.2%؛ والمعدل السنوي المركب = ((32.0 ÷ 26.2)^(1÷5) − 1) × 100 = +4.1%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (32.0 ÷ 26.2 − 1) × 100 = +22.2%; CAGR = ((32.0 ÷ 26.2)^(1÷5) − 1) × 100 = +4.1%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Employed persons (15+) انتقل من 26.2 إلى 32.0 Million employed persons بين 2020 و2025، بمعدل سنوي مركب +4.1%؛ وأعلى قيمة في السلسلة 32.0 (2025) وأدناها 14.4 (1993).",
+   "en": "Employed persons (15+) moved from 26.2 to 32.0 Million employed persons between 2020 and 2025, a CAGR of +4.1%; the series peaks at 32.0 (2025) and bottoms at 14.4 (1993)."
+  },
+  "s": {
+   "ar": "IDSC — عدد المشتغلين (15 سنة فأكثر) (الجهاز المركزى للتعبئة العامة والإحصاء)، 2020–2025",
+   "en": "IDSC — Employed persons (15+) (source: Central Agency for Public Mobilization and Statistics (CAPMAS)), 2020–2025"
+  }
+ },
+ {
+  "id": 27,
+  "section": "labour",
+  "t": {
+   "ar": "عدد المتعطلين (15 - 64 سنة): من 2020 إلى 2025",
+   "en": "Unemployed persons (15-64): 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "2.1 Million persons (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "2.3 Million persons (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "-5.4%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "-1.1%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (2.1 ÷ 2.3 − 1) × 100 = -5.4%؛ والمعدل السنوي المركب = ((2.1 ÷ 2.3)^(1÷5) − 1) × 100 = -1.1%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (2.1 ÷ 2.3 − 1) × 100 = -5.4%; CAGR = ((2.1 ÷ 2.3)^(1÷5) − 1) × 100 = -1.1%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Unemployed persons (15-64) انتقل من 2.3 إلى 2.1 Million persons بين 2020 و2025، بمعدل سنوي مركب -1.1%؛ وأعلى قيمة في السلسلة 3.7 (2015) وأدناها 0.5 (1980).",
+   "en": "Unemployed persons (15-64) moved from 2.3 to 2.1 Million persons between 2020 and 2025, a CAGR of -1.1%; the series peaks at 3.7 (2015) and bottoms at 0.5 (1980)."
+  },
+  "s": {
+   "ar": "IDSC — عدد المتعطلين (15 - 64 سنة) (الجهاز المركزى للتعبئة العامة والإحصاء)، 2020–2025",
+   "en": "IDSC — Unemployed persons (15-64) (source: Central Agency for Public Mobilization and Statistics (CAPMAS)), 2020–2025"
+  }
+ },
+ {
+  "id": 28,
+  "section": "edu",
+  "t": {
+   "ar": "عدد التلاميذ المقيدين بالتعليم قبل الجامعي: من 2020 إلى 2025",
+   "en": "Pre-university enrolled students: 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "28.9 Million Student (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "25.3 Million Student (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+14.1%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+2.7%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (28.9 ÷ 25.3 − 1) × 100 = +14.1%؛ والمعدل السنوي المركب = ((28.9 ÷ 25.3)^(1÷5) − 1) × 100 = +2.7%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (28.9 ÷ 25.3 − 1) × 100 = +14.1%; CAGR = ((28.9 ÷ 25.3)^(1÷5) − 1) × 100 = +2.7%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Pre-university enrolled students انتقل من 25.3 إلى 28.9 Million Student بين 2020 و2025، بمعدل سنوي مركب +2.7%؛ وأعلى قيمة في السلسلة 28.9 (2025) وأدناها 20.6 (2014).",
+   "en": "Pre-university enrolled students moved from 25.3 to 28.9 Million Student between 2020 and 2025, a CAGR of +2.7%; the series peaks at 28.9 (2025) and bottoms at 20.6 (2014)."
+  },
+  "s": {
+   "ar": "IDSC — عدد التلاميذ المقيدين بالتعليم قبل الجامعي (الجهاز المركزى للتعبئة العامة والإحصاء)، 2020–2025",
+   "en": "IDSC — Pre-university enrolled students (source: Central Agency for Public Mobilization and Statistics (CAPMAS)), 2020–2025"
+  }
+ },
+ {
+  "id": 29,
+  "section": "edu",
+  "t": {
+   "ar": "عدد الفصول بالتعليم قبل الجامعي: من 2020 إلى 2025",
+   "en": "Pre-university classrooms: 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "745.9 Thousand Class (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "570.1 Thousand Class (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+30.8%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+5.5%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (745.9 ÷ 570.1 − 1) × 100 = +30.8%؛ والمعدل السنوي المركب = ((745.9 ÷ 570.1)^(1÷5) − 1) × 100 = +5.5%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (745.9 ÷ 570.1 − 1) × 100 = +30.8%; CAGR = ((745.9 ÷ 570.1)^(1÷5) − 1) × 100 = +5.5%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Pre-university classrooms انتقل من 570.1 إلى 745.9 Thousand Class بين 2020 و2025، بمعدل سنوي مركب +5.5%؛ وأعلى قيمة في السلسلة 745.9 (2025) وأدناها 316.0 (1992).",
+   "en": "Pre-university classrooms moved from 570.1 to 745.9 Thousand Class between 2020 and 2025, a CAGR of +5.5%; the series peaks at 745.9 (2025) and bottoms at 316.0 (1992)."
+  },
+  "s": {
+   "ar": "IDSC — عدد الفصول بالتعليم قبل الجامعي (وزارة التربية والتعليم والتعليم الفني / الأزهر الشريف)، 2020–2025",
+   "en": "IDSC — Pre-university classrooms (source: original publisher), 2020–2025"
+  }
+ },
+ {
+  "id": 30,
+  "section": "edu",
+  "t": {
+   "ar": "عدد المدارس بالتعليم قبل الجامعي: من 2021 إلى 2026",
+   "en": "Pre-university schools: 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "74.8 Thousand School (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "68.9 Thousand School (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+8.7%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+1.7%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (74.8 ÷ 68.9 − 1) × 100 = +8.7%؛ والمعدل السنوي المركب = ((74.8 ÷ 68.9)^(1÷5) − 1) × 100 = +1.7%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (74.8 ÷ 68.9 − 1) × 100 = +8.7%; CAGR = ((74.8 ÷ 68.9)^(1÷5) − 1) × 100 = +1.7%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Pre-university schools انتقل من 68.9 إلى 74.8 Thousand School بين 2021 و2026، بمعدل سنوي مركب +1.7%؛ وأعلى قيمة في السلسلة 74.8 (2026) وأدناها 53.8 (2010).",
+   "en": "Pre-university schools moved from 68.9 to 74.8 Thousand School between 2021 and 2026, a CAGR of +1.7%; the series peaks at 74.8 (2026) and bottoms at 53.8 (2010)."
+  },
+  "s": {
+   "ar": "IDSC — عدد المدارس بالتعليم قبل الجامعي (وزارة التربية والتعليم والتعليم الفني / الأزهر الشريف)، 2021–2026",
+   "en": "IDSC — Pre-university schools (source: original publisher), 2021–2026"
+  }
+ },
+ {
+  "id": 31,
+  "section": "edu",
+  "t": {
+   "ar": "عدد المدرسين بالتعليم قبل الجامعي: من 2020 إلى 2025",
+   "en": "Pre-university teachers: 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "1,034  Thousand (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "1,189  Thousand (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "-13.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "-2.8%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (1,034 ÷ 1,189 − 1) × 100 = -13.0%؛ والمعدل السنوي المركب = ((1,034 ÷ 1,189)^(1÷5) − 1) × 100 = -2.8%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (1,034 ÷ 1,189 − 1) × 100 = -13.0%; CAGR = ((1,034 ÷ 1,189)^(1÷5) − 1) × 100 = -2.8%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Pre-university teachers انتقل من 1,189 إلى 1,034  Thousand بين 2020 و2025، بمعدل سنوي مركب -2.8%؛ وأعلى قيمة في السلسلة 1,207 (2019) وأدناها 999.6 (2010).",
+   "en": "Pre-university teachers moved from 1,189 to 1,034  Thousand between 2020 and 2025, a CAGR of -2.8%; the series peaks at 1,207 (2019) and bottoms at 999.6 (2010)."
+  },
+  "s": {
+   "ar": "IDSC — عدد المدرسين بالتعليم قبل الجامعي (وزارة التربية والتعليم والتعليم الفني / الأزهر الشريف)، 2020–2025",
+   "en": "IDSC — Pre-university teachers (source: original publisher), 2020–2025"
+  }
+ },
+ {
+  "id": 32,
+  "section": "edu",
+  "t": {
+   "ar": "متوسط كثافة الفصل بالتعليم قبل الجامعي: من 2020 إلى 2025",
+   "en": "Average class density (pre-university): 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "38.4  Student / Class (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "44.5  Student / Class (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "-13.7%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "-2.9%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (38.4 ÷ 44.5 − 1) × 100 = -13.7%؛ والمعدل السنوي المركب = ((38.4 ÷ 44.5)^(1÷5) − 1) × 100 = -2.9%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (38.4 ÷ 44.5 − 1) × 100 = -13.7%; CAGR = ((38.4 ÷ 44.5)^(1÷5) − 1) × 100 = -2.9%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Average class density (pre-university) انتقل من 44.5 إلى 38.4  Student / Class بين 2020 و2025، بمعدل سنوي مركب -2.9%؛ وأعلى قيمة في السلسلة 46.4 (2022) وأدناها 35.2 (2010).",
+   "en": "Average class density (pre-university) moved from 44.5 to 38.4  Student / Class between 2020 and 2025, a CAGR of -2.9%; the series peaks at 46.4 (2022) and bottoms at 35.2 (2010)."
+  },
+  "s": {
+   "ar": "IDSC — متوسط كثافة الفصل بالتعليم قبل الجامعي (وزارة التربية والتعليم والتعليم الفني / الأزهر الشريف)، 2020–2025",
+   "en": "IDSC — Average class density (pre-university) (source: original publisher), 2020–2025"
+  }
+ },
+ {
+  "id": 33,
+  "section": "social",
+  "t": {
+   "ar": "عدد بطاقات المستفيدين من برنامج تكافل وكرامة: من 2020 إلى 2025",
+   "en": "Takaful and Karama beneficiary cards: 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "5,194 Thousand Card (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "3,197 Thousand Card (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+62.5%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+10.2%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (5,194 ÷ 3,197 − 1) × 100 = +62.5%؛ والمعدل السنوي المركب = ((5,194 ÷ 3,197)^(1÷5) − 1) × 100 = +10.2%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (5,194 ÷ 3,197 − 1) × 100 = +62.5%; CAGR = ((5,194 ÷ 3,197)^(1÷5) − 1) × 100 = +10.2%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Takaful and Karama beneficiary cards انتقل من 3,197 إلى 5,194 Thousand Card بين 2020 و2025، بمعدل سنوي مركب +10.2%؛ وأعلى قيمة في السلسلة 5,194 (2025) وأدناها 1,733 (2017).",
+   "en": "Takaful and Karama beneficiary cards moved from 3,197 to 5,194 Thousand Card between 2020 and 2025, a CAGR of +10.2%; the series peaks at 5,194 (2025) and bottoms at 1,733 (2017)."
+  },
+  "s": {
+   "ar": "IDSC — عدد بطاقات المستفيدين من برنامج تكافل وكرامة (وزارة التضامن الاجتماعى)، 2020–2025",
+   "en": "IDSC — Takaful and Karama beneficiary cards (source: Ministry of Social Solidarity), 2020–2025"
+  }
+ },
+ {
+  "id": 34,
+  "section": "social",
+  "t": {
+   "ar": "قيمة المبلغ المنصرف لبرنامج تكافل وكرامة: من 2021 إلى 2026",
+   "en": "Takaful and Karama disbursed amount: 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "47.5 Billion L.E (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "18.5 Billion L.E (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+157.1%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+20.8%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (47.5 ÷ 18.5 − 1) × 100 = +157.1%؛ والمعدل السنوي المركب = ((47.5 ÷ 18.5)^(1÷5) − 1) × 100 = +20.8%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (47.5 ÷ 18.5 − 1) × 100 = +157.1%; CAGR = ((47.5 ÷ 18.5)^(1÷5) − 1) × 100 = +20.8%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Takaful and Karama disbursed amount انتقل من 18.5 إلى 47.5 Billion L.E بين 2021 و2026، بمعدل سنوي مركب +20.8%؛ وأعلى قيمة في السلسلة 47.5 (2026) وأدناها 0.1 (2015).",
+   "en": "Takaful and Karama disbursed amount moved from 18.5 to 47.5 Billion L.E between 2021 and 2026, a CAGR of +20.8%; the series peaks at 47.5 (2026) and bottoms at 0.1 (2015)."
+  },
+  "s": {
+   "ar": "IDSC — قيمة المبلغ المنصرف لبرنامج تكافل وكرامة (وزارة التضامن الاجتماعى)، 2021–2026",
+   "en": "IDSC — Takaful and Karama disbursed amount (source: Ministry of Social Solidarity), 2021–2026"
+  }
+ },
+ {
+  "id": 35,
+  "section": "social",
+  "t": {
+   "ar": "قيمة دعم التأمين الصحي والأدوية: من 2021 إلى 2026",
+   "en": "Health insurance and medicine subsidy: 2021 to 2026"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "10,895,700 Million L.E (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "3,599,700 Million L.E (2021)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "+202.7%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "+24.8%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (10,895,700 ÷ 3,599,700 − 1) × 100 = +202.7%؛ والمعدل السنوي المركب = ((10,895,700 ÷ 3,599,700)^(1÷5) − 1) × 100 = +24.8%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (10,895,700 ÷ 3,599,700 − 1) × 100 = +202.7%; CAGR = ((10,895,700 ÷ 3,599,700)^(1÷5) − 1) × 100 = +24.8%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Health insurance and medicine subsidy انتقل من 3,599,700 إلى 10,895,700 Million L.E بين 2021 و2026، بمعدل سنوي مركب +24.8%؛ وأعلى قيمة في السلسلة 10,895,700 (2026) وأدناها 811,400 (2015).",
+   "en": "Health insurance and medicine subsidy moved from 3,599,700 to 10,895,700 Million L.E between 2021 and 2026, a CAGR of +24.8%; the series peaks at 10,895,700 (2026) and bottoms at 811,400 (2015)."
+  },
+  "s": {
+   "ar": "IDSC — قيمة دعم التأمين الصحي والأدوية (وزارة المالية)، 2021–2026",
+   "en": "IDSC — Health insurance and medicine subsidy (source: Ministry of Finance ), 2021–2026"
+  }
+ },
+ {
+  "id": 36,
+  "section": "environment",
+  "t": {
+   "ar": "عدد مصانع تدوير القمامة: من 2020 إلى 2025",
+   "en": "Waste recycling factories: 2020 to 2025"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest value"
+    },
+    "v": "38.0  Factory (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "قيمة سنة الأساس",
+     "en": "Baseline value"
+    },
+    "v": "51.0  Factory (2020)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "التغير الكلي",
+     "en": "Total change"
+    },
+    "v": "-25.5%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "معدل النمو السنوي المركب",
+     "en": "Compound annual growth"
+    },
+    "v": "-5.7%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "نسبة التغير = (القيمة الأحدث ÷ قيمة الأساس − 1) × 100 = (38.0 ÷ 51.0 − 1) × 100 = -25.5%؛ والمعدل السنوي المركب = ((38.0 ÷ 51.0)^(1÷5) − 1) × 100 = -5.7%",
+   "en": "Change = (latest ÷ baseline − 1) × 100 = (38.0 ÷ 51.0 − 1) × 100 = -25.5%; CAGR = ((38.0 ÷ 51.0)^(1÷5) − 1) × 100 = -5.7%"
+  },
+  "a": {
+   "ar": "القيم مأخوذة كما نشرها المركز دون تعديل، والمقارنة بين سنتين تحمل نفس الوحدة والتغطية؛ ولا تُستخدم سنوات غير منشورة.",
+   "en": "Values are as published by IDSC, unchanged; the comparison uses the same unit and coverage, and no unpublished year is filled in."
+  },
+  "c": {
+   "ar": "المؤشر Waste recycling factories انتقل من 51.0 إلى 38.0  Factory بين 2020 و2025، بمعدل سنوي مركب -5.7%؛ وأعلى قيمة في السلسلة 67.0 (2007) وأدناها 38.0 (2024).",
+   "en": "Waste recycling factories moved from 51.0 to 38.0  Factory between 2020 and 2025, a CAGR of -5.7%; the series peaks at 67.0 (2007) and bottoms at 38.0 (2024)."
+  },
+  "s": {
+   "ar": "IDSC — عدد مصانع تدوير القمامة (وزارة البيئة)، 2020–2025",
+   "en": "IDSC — Waste recycling factories (source: Ministry of State Environment Affairs), 2020–2025"
+  }
+ },
+ {
+  "id": 37,
+  "section": "pop",
+  "t": {
+   "ar": "عدد السكان: موقع القيمة الحالية بين أعلى وأدنى قيمة",
+   "en": "Population: where the latest value sits between the series high and low"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "أعلى قيمة",
+     "en": "Series high"
+    },
+    "v": "108.6 Thousand persons (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أدنى قيمة",
+     "en": "Series low"
+    },
+    "v": "57.0 Thousand persons (1994)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest"
+    },
+    "v": "108.6 Thousand persons (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "الموقع من المدى",
+     "en": "Position in range"
+    },
+    "v": "100.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الموقع = ((القيمة الأحدث − الأدنى) ÷ (الأعلى − الأدنى)) × 100 = ((108.6 − 57.0) ÷ (108.6 − 57.0)) × 100 = 100.0%",
+   "en": "Position = ((latest − low) ÷ (high − low)) × 100 = ((108.6 − 57.0) ÷ (108.6 − 57.0)) × 100 = 100.0%"
+  },
+  "a": {
+   "ar": "المدى محسوب على السنوات المنشورة فقط، والسلسلة قد تتضمن تعريفات مختلفة عبر الزمن إذا تغيّر منهج المصدر.",
+   "en": "The range uses published years only; the series may span definitional changes if the source changed methodology."
+  },
+  "c": {
+   "ar": "القيمة الحالية تقع عند 100.0% من المدى التاريخي بين 1994 و2025، أي أن المؤشر قريب من أعلى مستوى مسجل.",
+   "en": "The latest value sits at 100.0% of the historical range between 1994 and 2025, so the indicator is near its recorded high."
+  },
+  "s": {
+   "ar": "IDSC — عدد السكان، 1994–2025",
+   "en": "IDSC — Population, 1994–2025"
+  }
+ },
+ {
+  "id": 38,
+  "section": "growth",
+  "t": {
+   "ar": "معدل النمو الحقيقي للناتج المحلي الإجمالي: موقع القيمة الحالية بين أعلى وأدنى قيمة",
+   "en": "Real GDP growth rate: where the latest value sits between the series high and low"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "أعلى قيمة",
+     "en": "Series high"
+    },
+    "v": "9.8  % (1984)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أدنى قيمة",
+     "en": "Series low"
+    },
+    "v": "1.1  % (1991)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest"
+    },
+    "v": "5.1  % (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "الموقع من المدى",
+     "en": "Position in range"
+    },
+    "v": "45.8%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الموقع = ((القيمة الأحدث − الأدنى) ÷ (الأعلى − الأدنى)) × 100 = ((5.1 − 1.1) ÷ (9.8 − 1.1)) × 100 = 45.8%",
+   "en": "Position = ((latest − low) ÷ (high − low)) × 100 = ((5.1 − 1.1) ÷ (9.8 − 1.1)) × 100 = 45.8%"
+  },
+  "a": {
+   "ar": "المدى محسوب على السنوات المنشورة فقط، والسلسلة قد تتضمن تعريفات مختلفة عبر الزمن إذا تغيّر منهج المصدر.",
+   "en": "The range uses published years only; the series may span definitional changes if the source changed methodology."
+  },
+  "c": {
+   "ar": "القيمة الحالية تقع عند 45.8% من المدى التاريخي بين 1991 و1984، أي أن المؤشر في منتصف مداه.",
+   "en": "The latest value sits at 45.8% of the historical range between 1991 and 1984, so the indicator is mid-range."
+  },
+  "s": {
+   "ar": "IDSC — معدل النمو الحقيقي للناتج المحلي الإجمالي، 1983–2026",
+   "en": "IDSC — Real GDP growth rate, 1983–2026"
+  }
+ },
+ {
+  "id": 39,
+  "section": "labour",
+  "t": {
+   "ar": "معدل البطالة: موقع القيمة الحالية بين أعلى وأدنى قيمة",
+   "en": "Unemployment rate: where the latest value sits between the series high and low"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "أعلى قيمة",
+     "en": "Series high"
+    },
+    "v": "13.2  % (2013)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أدنى قيمة",
+     "en": "Series low"
+    },
+    "v": "6.3  % (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest"
+    },
+    "v": "6.3  % (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "الموقع من المدى",
+     "en": "Position in range"
+    },
+    "v": "0.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الموقع = ((القيمة الأحدث − الأدنى) ÷ (الأعلى − الأدنى)) × 100 = ((6.3 − 6.3) ÷ (13.2 − 6.3)) × 100 = 0.0%",
+   "en": "Position = ((latest − low) ÷ (high − low)) × 100 = ((6.3 − 6.3) ÷ (13.2 − 6.3)) × 100 = 0.0%"
+  },
+  "a": {
+   "ar": "المدى محسوب على السنوات المنشورة فقط، والسلسلة قد تتضمن تعريفات مختلفة عبر الزمن إذا تغيّر منهج المصدر.",
+   "en": "The range uses published years only; the series may span definitional changes if the source changed methodology."
+  },
+  "c": {
+   "ar": "القيمة الحالية تقع عند 0.0% من المدى التاريخي بين 2025 و2013، أي أن المؤشر قريب من أدنى مستوى مسجل.",
+   "en": "The latest value sits at 0.0% of the historical range between 2025 and 2013, so the indicator is near its recorded low."
+  },
+  "s": {
+   "ar": "IDSC — معدل البطالة، 1990–2025",
+   "en": "IDSC — Unemployment rate, 1990–2025"
+  }
+ },
+ {
+  "id": 40,
+  "section": "money",
+  "t": {
+   "ar": "صافي الاحتياطيات الدولية لدى البنك المركزي المصري: موقع القيمة الحالية بين أعلى وأدنى قيمة",
+   "en": "Net international reserves (CBE): where the latest value sits between the series high and low"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "أعلى قيمة",
+     "en": "Series high"
+    },
+    "v": "55.1 Billion Dollar (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أدنى قيمة",
+     "en": "Series low"
+    },
+    "v": "6.5 Billion Dollar (1991)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest"
+    },
+    "v": "55.1 Billion Dollar (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "الموقع من المدى",
+     "en": "Position in range"
+    },
+    "v": "100.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الموقع = ((القيمة الأحدث − الأدنى) ÷ (الأعلى − الأدنى)) × 100 = ((55.1 − 6.5) ÷ (55.1 − 6.5)) × 100 = 100.0%",
+   "en": "Position = ((latest − low) ÷ (high − low)) × 100 = ((55.1 − 6.5) ÷ (55.1 − 6.5)) × 100 = 100.0%"
+  },
+  "a": {
+   "ar": "المدى محسوب على السنوات المنشورة فقط، والسلسلة قد تتضمن تعريفات مختلفة عبر الزمن إذا تغيّر منهج المصدر.",
+   "en": "The range uses published years only; the series may span definitional changes if the source changed methodology."
+  },
+  "c": {
+   "ar": "القيمة الحالية تقع عند 100.0% من المدى التاريخي بين 1991 و2026، أي أن المؤشر قريب من أعلى مستوى مسجل.",
+   "en": "The latest value sits at 100.0% of the historical range between 1991 and 2026, so the indicator is near its recorded high."
+  },
+  "s": {
+   "ar": "IDSC — صافي الاحتياطيات الدولية لدى البنك المركزي المصري، 1991–2026",
+   "en": "IDSC — Net international reserves (CBE), 1991–2026"
+  }
+ },
+ {
+  "id": 41,
+  "section": "external",
+  "t": {
+   "ar": "الدين الخارجي: موقع القيمة الحالية بين أعلى وأدنى قيمة",
+   "en": "External debt: where the latest value sits between the series high and low"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "أعلى قيمة",
+     "en": "Series high"
+    },
+    "v": "164.7 Billion Dollar (2023)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أدنى قيمة",
+     "en": "Series low"
+    },
+    "v": "26.6 Billion Dollar (2001)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest"
+    },
+    "v": "161.2 Billion Dollar (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "الموقع من المدى",
+     "en": "Position in range"
+    },
+    "v": "97.5%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الموقع = ((القيمة الأحدث − الأدنى) ÷ (الأعلى − الأدنى)) × 100 = ((161.2 − 26.6) ÷ (164.7 − 26.6)) × 100 = 97.5%",
+   "en": "Position = ((latest − low) ÷ (high − low)) × 100 = ((161.2 − 26.6) ÷ (164.7 − 26.6)) × 100 = 97.5%"
+  },
+  "a": {
+   "ar": "المدى محسوب على السنوات المنشورة فقط، والسلسلة قد تتضمن تعريفات مختلفة عبر الزمن إذا تغيّر منهج المصدر.",
+   "en": "The range uses published years only; the series may span definitional changes if the source changed methodology."
+  },
+  "c": {
+   "ar": "القيمة الحالية تقع عند 97.5% من المدى التاريخي بين 2001 و2023، أي أن المؤشر قريب من أعلى مستوى مسجل.",
+   "en": "The latest value sits at 97.5% of the historical range between 2001 and 2023, so the indicator is near its recorded high."
+  },
+  "s": {
+   "ar": "IDSC — الدين الخارجي، 1991–2025",
+   "en": "IDSC — External debt, 1991–2025"
+  }
+ },
+ {
+  "id": 42,
+  "section": "external",
+  "t": {
+   "ar": "متحصلات رسوم المرور بقناة السويس: موقع القيمة الحالية بين أعلى وأدنى قيمة",
+   "en": "Suez Canal transit receipts: where the latest value sits between the series high and low"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "أعلى قيمة",
+     "en": "Series high"
+    },
+    "v": "8.8 Billion Dollar (2023)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أدنى قيمة",
+     "en": "Series low"
+    },
+    "v": "1.7 Billion Dollar (1991)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest"
+    },
+    "v": "4.4 Billion Dollar (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "الموقع من المدى",
+     "en": "Position in range"
+    },
+    "v": "38.2%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الموقع = ((القيمة الأحدث − الأدنى) ÷ (الأعلى − الأدنى)) × 100 = ((4.4 − 1.7) ÷ (8.8 − 1.7)) × 100 = 38.2%",
+   "en": "Position = ((latest − low) ÷ (high − low)) × 100 = ((4.4 − 1.7) ÷ (8.8 − 1.7)) × 100 = 38.2%"
+  },
+  "a": {
+   "ar": "المدى محسوب على السنوات المنشورة فقط، والسلسلة قد تتضمن تعريفات مختلفة عبر الزمن إذا تغيّر منهج المصدر.",
+   "en": "The range uses published years only; the series may span definitional changes if the source changed methodology."
+  },
+  "c": {
+   "ar": "القيمة الحالية تقع عند 38.2% من المدى التاريخي بين 1991 و2023، أي أن المؤشر قريب من أدنى مستوى مسجل.",
+   "en": "The latest value sits at 38.2% of the historical range between 1991 and 2023, so the indicator is near its recorded low."
+  },
+  "s": {
+   "ar": "IDSC — متحصلات رسوم المرور بقناة السويس، 1991–2026",
+   "en": "IDSC — Suez Canal transit receipts, 1991–2026"
+  }
+ },
+ {
+  "id": 43,
+  "section": "external",
+  "t": {
+   "ar": "قيمة تحويلات المصريين العاملين بالخارج: موقع القيمة الحالية بين أعلى وأدنى قيمة",
+   "en": "Remittances of Egyptians abroad: where the latest value sits between the series high and low"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "أعلى قيمة",
+     "en": "Series high"
+    },
+    "v": "47.3 Billion Dollar (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أدنى قيمة",
+     "en": "Series low"
+    },
+    "v": "1.4 Billion Dollar (1991)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest"
+    },
+    "v": "47.3 Billion Dollar (2026)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "الموقع من المدى",
+     "en": "Position in range"
+    },
+    "v": "100.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الموقع = ((القيمة الأحدث − الأدنى) ÷ (الأعلى − الأدنى)) × 100 = ((47.3 − 1.4) ÷ (47.3 − 1.4)) × 100 = 100.0%",
+   "en": "Position = ((latest − low) ÷ (high − low)) × 100 = ((47.3 − 1.4) ÷ (47.3 − 1.4)) × 100 = 100.0%"
+  },
+  "a": {
+   "ar": "المدى محسوب على السنوات المنشورة فقط، والسلسلة قد تتضمن تعريفات مختلفة عبر الزمن إذا تغيّر منهج المصدر.",
+   "en": "The range uses published years only; the series may span definitional changes if the source changed methodology."
+  },
+  "c": {
+   "ar": "القيمة الحالية تقع عند 100.0% من المدى التاريخي بين 1991 و2026، أي أن المؤشر قريب من أعلى مستوى مسجل.",
+   "en": "The latest value sits at 100.0% of the historical range between 1991 and 2026, so the indicator is near its recorded high."
+  },
+  "s": {
+   "ar": "IDSC — قيمة تحويلات المصريين العاملين بالخارج، 1991–2026",
+   "en": "IDSC — Remittances of Egyptians abroad, 1991–2026"
+  }
+ },
+ {
+  "id": 44,
+  "section": "labour",
+  "t": {
+   "ar": "قوة العمل (15 سنة فأكثر): موقع القيمة الحالية بين أعلى وأدنى قيمة",
+   "en": "Labour force (15+): where the latest value sits between the series high and low"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "أعلى قيمة",
+     "en": "Series high"
+    },
+    "v": "34.2 Million persons (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أدنى قيمة",
+     "en": "Series low"
+    },
+    "v": "15.4 Million persons (1992)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest"
+    },
+    "v": "34.2 Million persons (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "الموقع من المدى",
+     "en": "Position in range"
+    },
+    "v": "100.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الموقع = ((القيمة الأحدث − الأدنى) ÷ (الأعلى − الأدنى)) × 100 = ((34.2 − 15.4) ÷ (34.2 − 15.4)) × 100 = 100.0%",
+   "en": "Position = ((latest − low) ÷ (high − low)) × 100 = ((34.2 − 15.4) ÷ (34.2 − 15.4)) × 100 = 100.0%"
+  },
+  "a": {
+   "ar": "المدى محسوب على السنوات المنشورة فقط، والسلسلة قد تتضمن تعريفات مختلفة عبر الزمن إذا تغيّر منهج المصدر.",
+   "en": "The range uses published years only; the series may span definitional changes if the source changed methodology."
+  },
+  "c": {
+   "ar": "القيمة الحالية تقع عند 100.0% من المدى التاريخي بين 1992 و2025، أي أن المؤشر قريب من أعلى مستوى مسجل.",
+   "en": "The latest value sits at 100.0% of the historical range between 1992 and 2025, so the indicator is near its recorded high."
+  },
+  "s": {
+   "ar": "IDSC — قوة العمل (15 سنة فأكثر)، 1990–2025",
+   "en": "IDSC — Labour force (15+), 1990–2025"
+  }
+ },
+ {
+  "id": 45,
+  "section": "labour",
+  "t": {
+   "ar": "عدد المشتغلين (15 سنة فأكثر): موقع القيمة الحالية بين أعلى وأدنى قيمة",
+   "en": "Employed persons (15+): where the latest value sits between the series high and low"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "أعلى قيمة",
+     "en": "Series high"
+    },
+    "v": "32.0 Million employed persons (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أدنى قيمة",
+     "en": "Series low"
+    },
+    "v": "14.4 Million employed persons (1993)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest"
+    },
+    "v": "32.0 Million employed persons (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "الموقع من المدى",
+     "en": "Position in range"
+    },
+    "v": "100.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الموقع = ((القيمة الأحدث − الأدنى) ÷ (الأعلى − الأدنى)) × 100 = ((32.0 − 14.4) ÷ (32.0 − 14.4)) × 100 = 100.0%",
+   "en": "Position = ((latest − low) ÷ (high − low)) × 100 = ((32.0 − 14.4) ÷ (32.0 − 14.4)) × 100 = 100.0%"
+  },
+  "a": {
+   "ar": "المدى محسوب على السنوات المنشورة فقط، والسلسلة قد تتضمن تعريفات مختلفة عبر الزمن إذا تغيّر منهج المصدر.",
+   "en": "The range uses published years only; the series may span definitional changes if the source changed methodology."
+  },
+  "c": {
+   "ar": "القيمة الحالية تقع عند 100.0% من المدى التاريخي بين 1993 و2025، أي أن المؤشر قريب من أعلى مستوى مسجل.",
+   "en": "The latest value sits at 100.0% of the historical range between 1993 and 2025, so the indicator is near its recorded high."
+  },
+  "s": {
+   "ar": "IDSC — عدد المشتغلين (15 سنة فأكثر)، 1993–2025",
+   "en": "IDSC — Employed persons (15+), 1993–2025"
+  }
+ },
+ {
+  "id": 46,
+  "section": "labour",
+  "t": {
+   "ar": "عدد المتعطلين (15 - 64 سنة): موقع القيمة الحالية بين أعلى وأدنى قيمة",
+   "en": "Unemployed persons (15-64): where the latest value sits between the series high and low"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "أعلى قيمة",
+     "en": "Series high"
+    },
+    "v": "3.7 Million persons (2015)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أدنى قيمة",
+     "en": "Series low"
+    },
+    "v": "0.5 Million persons (1980)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "القيمة الأحدث",
+     "en": "Latest"
+    },
+    "v": "2.1 Million persons (2025)",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "الموقع من المدى",
+     "en": "Position in range"
+    },
+    "v": "51.9%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الموقع = ((القيمة الأحدث − الأدنى) ÷ (الأعلى − الأدنى)) × 100 = ((2.1 − 0.5) ÷ (3.7 − 0.5)) × 100 = 51.9%",
+   "en": "Position = ((latest − low) ÷ (high − low)) × 100 = ((2.1 − 0.5) ÷ (3.7 − 0.5)) × 100 = 51.9%"
+  },
+  "a": {
+   "ar": "المدى محسوب على السنوات المنشورة فقط، والسلسلة قد تتضمن تعريفات مختلفة عبر الزمن إذا تغيّر منهج المصدر.",
+   "en": "The range uses published years only; the series may span definitional changes if the source changed methodology."
+  },
+  "c": {
+   "ar": "القيمة الحالية تقع عند 51.9% من المدى التاريخي بين 1980 و2015، أي أن المؤشر في منتصف مداه.",
+   "en": "The latest value sits at 51.9% of the historical range between 1980 and 2015, so the indicator is mid-range."
+  },
+  "s": {
+   "ar": "IDSC — عدد المتعطلين (15 - 64 سنة)، 1980–2025",
+   "en": "IDSC — Unemployed persons (15-64), 1980–2025"
+  }
+ },
+ {
+  "id": 47,
+  "section": "growth",
+  "t": {
+   "ar": "معدل النمو الحقيقي للناتج المحلي الإجمالي: تقلب التغير السنوي وأكبر قفزة",
+   "en": "Real GDP growth rate: volatility of annual change and the largest jump"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "الانحراف المعياري للتغير السنوي (آخر 10 سنوات)",
+     "en": "Std. dev. of annual change (last 10 years)"
+    },
+    "v": "46.2 نقطة مئوية",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "متوسط التغير السنوي",
+     "en": "Mean annual change"
+    },
+    "v": "+10.4%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أكبر قفزة",
+     "en": "Largest single-year move"
+    },
+    "v": "+270.4% في 1992",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الانحراف المعياري = جذر متوسط مربعات انحرافات التغير السنوي عن متوسطها في آخر 10 سنة = 46.2؛ وأكبر قفزة = أقصى قيمة مطلقة للتغير السنوي = +270.4% (1992)",
+   "en": "Std. dev. = square root of the mean squared deviation of annual changes from their mean over the last 10 years = 46.2; largest move = the annual change with the largest absolute value = +270.4% (1992)"
+  },
+  "a": {
+   "ar": "التغير السنوي محسوب بين سنوات متتالية منشورة فقط؛ أي سنة ناقصة تقطع السلسلة ولا تُقدر.",
+   "en": "Annual change is computed only between consecutive published years; a missing year breaks the chain and is not estimated."
+  },
+  "c": {
+   "ar": "تقلب المؤشر 46.2 نقطة مئوية حول متوسط +10.4%، وأكبر تحرك في سنة واحدة كان +270.4% في 1992؛ وهذا يعني أن المسار غير مستقر ويعتمد على صدمات سنوية.",
+   "en": "The indicator varies by 46.2 percentage points around a mean of +10.4%, and its largest one-year move was +270.4% in 1992, so the path is unstable and shock-driven."
+  },
+  "s": {
+   "ar": "IDSC — معدل النمو الحقيقي للناتج المحلي الإجمالي",
+   "en": "IDSC — Real GDP growth rate"
+  }
+ },
+ {
+  "id": 48,
+  "section": "labour",
+  "t": {
+   "ar": "معدل البطالة: تقلب التغير السنوي وأكبر قفزة",
+   "en": "Unemployment rate: volatility of annual change and the largest jump"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "الانحراف المعياري للتغير السنوي (آخر 10 سنوات)",
+     "en": "Std. dev. of annual change (last 10 years)"
+    },
+    "v": "6.1 نقطة مئوية",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "متوسط التغير السنوي",
+     "en": "Mean annual change"
+    },
+    "v": "-6.6%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أكبر قفزة",
+     "en": "Largest single-year move"
+    },
+    "v": "+33.3% في 2011",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الانحراف المعياري = جذر متوسط مربعات انحرافات التغير السنوي عن متوسطها في آخر 10 سنة = 6.1؛ وأكبر قفزة = أقصى قيمة مطلقة للتغير السنوي = +33.3% (2011)",
+   "en": "Std. dev. = square root of the mean squared deviation of annual changes from their mean over the last 10 years = 6.1; largest move = the annual change with the largest absolute value = +33.3% (2011)"
+  },
+  "a": {
+   "ar": "التغير السنوي محسوب بين سنوات متتالية منشورة فقط؛ أي سنة ناقصة تقطع السلسلة ولا تُقدر.",
+   "en": "Annual change is computed only between consecutive published years; a missing year breaks the chain and is not estimated."
+  },
+  "c": {
+   "ar": "تقلب المؤشر 6.1 نقطة مئوية حول متوسط -6.6%، وأكبر تحرك في سنة واحدة كان +33.3% في 2011؛ وهذا يعني أن المسار غير مستقر ويعتمد على صدمات سنوية.",
+   "en": "The indicator varies by 6.1 percentage points around a mean of -6.6%, and its largest one-year move was +33.3% in 2011, so the path is unstable and shock-driven."
+  },
+  "s": {
+   "ar": "IDSC — معدل البطالة",
+   "en": "IDSC — Unemployment rate"
+  }
+ },
+ {
+  "id": 49,
+  "section": "external",
+  "t": {
+   "ar": "نسبة الدين الخارجي إلى الناتج المحلي: تقلب التغير السنوي وأكبر قفزة",
+   "en": "External debt (% of GDP): volatility of annual change and the largest jump"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "الانحراف المعياري للتغير السنوي (آخر 10 سنوات)",
+     "en": "Std. dev. of annual change (last 10 years)"
+    },
+    "v": "30.6 نقطة مئوية",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "متوسط التغير السنوي",
+     "en": "Mean annual change"
+    },
+    "v": "+14.9%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أكبر قفزة",
+     "en": "Largest single-year move"
+    },
+    "v": "+102.4% في 2017",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الانحراف المعياري = جذر متوسط مربعات انحرافات التغير السنوي عن متوسطها في آخر 10 سنة = 30.6؛ وأكبر قفزة = أقصى قيمة مطلقة للتغير السنوي = +102.4% (2017)",
+   "en": "Std. dev. = square root of the mean squared deviation of annual changes from their mean over the last 10 years = 30.6; largest move = the annual change with the largest absolute value = +102.4% (2017)"
+  },
+  "a": {
+   "ar": "التغير السنوي محسوب بين سنوات متتالية منشورة فقط؛ أي سنة ناقصة تقطع السلسلة ولا تُقدر.",
+   "en": "Annual change is computed only between consecutive published years; a missing year breaks the chain and is not estimated."
+  },
+  "c": {
+   "ar": "تقلب المؤشر 30.6 نقطة مئوية حول متوسط +14.9%، وأكبر تحرك في سنة واحدة كان +102.4% في 2017؛ وهذا يعني أن المسار غير مستقر ويعتمد على صدمات سنوية.",
+   "en": "The indicator varies by 30.6 percentage points around a mean of +14.9%, and its largest one-year move was +102.4% in 2017, so the path is unstable and shock-driven."
+  },
+  "s": {
+   "ar": "IDSC — نسبة الدين الخارجي إلى الناتج المحلي",
+   "en": "IDSC — External debt (% of GDP)"
+  }
+ },
+ {
+  "id": 50,
+  "section": "money",
+  "t": {
+   "ar": "صافي الاحتياطيات الدولية لدى البنك المركزي المصري: تقلب التغير السنوي وأكبر قفزة",
+   "en": "Net international reserves (CBE): volatility of annual change and the largest jump"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "الانحراف المعياري للتغير السنوي (آخر 10 سنوات)",
+     "en": "Std. dev. of annual change (last 10 years)"
+    },
+    "v": "27.3 نقطة مئوية",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "متوسط التغير السنوي",
+     "en": "Mean annual change"
+    },
+    "v": "+15.0%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أكبر قفزة",
+     "en": "Largest single-year move"
+    },
+    "v": "+78.4% في 2017",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الانحراف المعياري = جذر متوسط مربعات انحرافات التغير السنوي عن متوسطها في آخر 10 سنة = 27.3؛ وأكبر قفزة = أقصى قيمة مطلقة للتغير السنوي = +78.4% (2017)",
+   "en": "Std. dev. = square root of the mean squared deviation of annual changes from their mean over the last 10 years = 27.3; largest move = the annual change with the largest absolute value = +78.4% (2017)"
+  },
+  "a": {
+   "ar": "التغير السنوي محسوب بين سنوات متتالية منشورة فقط؛ أي سنة ناقصة تقطع السلسلة ولا تُقدر.",
+   "en": "Annual change is computed only between consecutive published years; a missing year breaks the chain and is not estimated."
+  },
+  "c": {
+   "ar": "تقلب المؤشر 27.3 نقطة مئوية حول متوسط +15.0%، وأكبر تحرك في سنة واحدة كان +78.4% في 2017؛ وهذا يعني أن المسار غير مستقر ويعتمد على صدمات سنوية.",
+   "en": "The indicator varies by 27.3 percentage points around a mean of +15.0%, and its largest one-year move was +78.4% in 2017, so the path is unstable and shock-driven."
+  },
+  "s": {
+   "ar": "IDSC — صافي الاحتياطيات الدولية لدى البنك المركزي المصري",
+   "en": "IDSC — Net international reserves (CBE)"
+  }
+ },
+ {
+  "id": 51,
+  "section": "external",
+  "t": {
+   "ar": "الدين الخارجي: تقلب التغير السنوي وأكبر قفزة",
+   "en": "External debt: volatility of annual change and the largest jump"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "الانحراف المعياري للتغير السنوي (آخر 10 سنوات)",
+     "en": "Std. dev. of annual change (last 10 years)"
+    },
+    "v": "11.8 نقطة مئوية",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "متوسط التغير السنوي",
+     "en": "Mean annual change"
+    },
+    "v": "+13.5%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أكبر قفزة",
+     "en": "Largest single-year move"
+    },
+    "v": "+41.7% في 2017",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الانحراف المعياري = جذر متوسط مربعات انحرافات التغير السنوي عن متوسطها في آخر 10 سنة = 11.8؛ وأكبر قفزة = أقصى قيمة مطلقة للتغير السنوي = +41.7% (2017)",
+   "en": "Std. dev. = square root of the mean squared deviation of annual changes from their mean over the last 10 years = 11.8; largest move = the annual change with the largest absolute value = +41.7% (2017)"
+  },
+  "a": {
+   "ar": "التغير السنوي محسوب بين سنوات متتالية منشورة فقط؛ أي سنة ناقصة تقطع السلسلة ولا تُقدر.",
+   "en": "Annual change is computed only between consecutive published years; a missing year breaks the chain and is not estimated."
+  },
+  "c": {
+   "ar": "تقلب المؤشر 11.8 نقطة مئوية حول متوسط +13.5%، وأكبر تحرك في سنة واحدة كان +41.7% في 2017؛ وهذا يعني أن المسار غير مستقر ويعتمد على صدمات سنوية.",
+   "en": "The indicator varies by 11.8 percentage points around a mean of +13.5%, and its largest one-year move was +41.7% in 2017, so the path is unstable and shock-driven."
+  },
+  "s": {
+   "ar": "IDSC — الدين الخارجي",
+   "en": "IDSC — External debt"
+  }
+ },
+ {
+  "id": 52,
+  "section": "external",
+  "t": {
+   "ar": "قيمة تحويلات المصريين العاملين بالخارج: تقلب التغير السنوي وأكبر قفزة",
+   "en": "Remittances of Egyptians abroad: volatility of annual change and the largest jump"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "الانحراف المعياري للتغير السنوي (آخر 10 سنوات)",
+     "en": "Std. dev. of annual change (last 10 years)"
+    },
+    "v": "24.4 نقطة مئوية",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "متوسط التغير السنوي",
+     "en": "Mean annual change"
+    },
+    "v": "+13.4%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أكبر قفزة",
+     "en": "Largest single-year move"
+    },
+    "v": "+106.2% في 1992",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الانحراف المعياري = جذر متوسط مربعات انحرافات التغير السنوي عن متوسطها في آخر 10 سنة = 24.4؛ وأكبر قفزة = أقصى قيمة مطلقة للتغير السنوي = +106.2% (1992)",
+   "en": "Std. dev. = square root of the mean squared deviation of annual changes from their mean over the last 10 years = 24.4; largest move = the annual change with the largest absolute value = +106.2% (1992)"
+  },
+  "a": {
+   "ar": "التغير السنوي محسوب بين سنوات متتالية منشورة فقط؛ أي سنة ناقصة تقطع السلسلة ولا تُقدر.",
+   "en": "Annual change is computed only between consecutive published years; a missing year breaks the chain and is not estimated."
+  },
+  "c": {
+   "ar": "تقلب المؤشر 24.4 نقطة مئوية حول متوسط +13.4%، وأكبر تحرك في سنة واحدة كان +106.2% في 1992؛ وهذا يعني أن المسار غير مستقر ويعتمد على صدمات سنوية.",
+   "en": "The indicator varies by 24.4 percentage points around a mean of +13.4%, and its largest one-year move was +106.2% in 1992, so the path is unstable and shock-driven."
+  },
+  "s": {
+   "ar": "IDSC — قيمة تحويلات المصريين العاملين بالخارج",
+   "en": "IDSC — Remittances of Egyptians abroad"
+  }
+ },
+ {
+  "id": 53,
+  "section": "external",
+  "t": {
+   "ar": "متحصلات رسوم المرور بقناة السويس: تقلب التغير السنوي وأكبر قفزة",
+   "en": "Suez Canal transit receipts: volatility of annual change and the largest jump"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "الانحراف المعياري للتغير السنوي (آخر 10 سنوات)",
+     "en": "Std. dev. of annual change (last 10 years)"
+    },
+    "v": "20.8 نقطة مئوية",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "متوسط التغير السنوي",
+     "en": "Mean annual change"
+    },
+    "v": "+1.1%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أكبر قفزة",
+     "en": "Largest single-year move"
+    },
+    "v": "-45.5% في 2025",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الانحراف المعياري = جذر متوسط مربعات انحرافات التغير السنوي عن متوسطها في آخر 10 سنة = 20.8؛ وأكبر قفزة = أقصى قيمة مطلقة للتغير السنوي = -45.5% (2025)",
+   "en": "Std. dev. = square root of the mean squared deviation of annual changes from their mean over the last 10 years = 20.8; largest move = the annual change with the largest absolute value = -45.5% (2025)"
+  },
+  "a": {
+   "ar": "التغير السنوي محسوب بين سنوات متتالية منشورة فقط؛ أي سنة ناقصة تقطع السلسلة ولا تُقدر.",
+   "en": "Annual change is computed only between consecutive published years; a missing year breaks the chain and is not estimated."
+  },
+  "c": {
+   "ar": "تقلب المؤشر 20.8 نقطة مئوية حول متوسط +1.1%، وأكبر تحرك في سنة واحدة كان -45.5% في 2025؛ وهذا يعني أن المسار غير مستقر ويعتمد على صدمات سنوية.",
+   "en": "The indicator varies by 20.8 percentage points around a mean of +1.1%, and its largest one-year move was -45.5% in 2025, so the path is unstable and shock-driven."
+  },
+  "s": {
+   "ar": "IDSC — متحصلات رسوم المرور بقناة السويس",
+   "en": "IDSC — Suez Canal transit receipts"
+  }
+ },
+ {
+  "id": 54,
+  "section": "external",
+  "t": {
+   "ar": "صافي الاستثمار الأجنبي المباشر في مصر: تقلب التغير السنوي وأكبر قفزة",
+   "en": "Net FDI in Egypt: volatility of annual change and the largest jump"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "الانحراف المعياري للتغير السنوي (آخر 10 سنوات)",
+     "en": "Std. dev. of annual change (last 10 years)"
+    },
+    "v": "112.8 نقطة مئوية",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "متوسط التغير السنوي",
+     "en": "Mean annual change"
+    },
+    "v": "+39.5%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أكبر قفزة",
+     "en": "Largest single-year move"
+    },
+    "v": "+858.7% في 2005",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الانحراف المعياري = جذر متوسط مربعات انحرافات التغير السنوي عن متوسطها في آخر 10 سنة = 112.8؛ وأكبر قفزة = أقصى قيمة مطلقة للتغير السنوي = +858.7% (2005)",
+   "en": "Std. dev. = square root of the mean squared deviation of annual changes from their mean over the last 10 years = 112.8; largest move = the annual change with the largest absolute value = +858.7% (2005)"
+  },
+  "a": {
+   "ar": "التغير السنوي محسوب بين سنوات متتالية منشورة فقط؛ أي سنة ناقصة تقطع السلسلة ولا تُقدر.",
+   "en": "Annual change is computed only between consecutive published years; a missing year breaks the chain and is not estimated."
+  },
+  "c": {
+   "ar": "تقلب المؤشر 112.8 نقطة مئوية حول متوسط +39.5%، وأكبر تحرك في سنة واحدة كان +858.7% في 2005؛ وهذا يعني أن المسار غير مستقر ويعتمد على صدمات سنوية.",
+   "en": "The indicator varies by 112.8 percentage points around a mean of +39.5%, and its largest one-year move was +858.7% in 2005, so the path is unstable and shock-driven."
+  },
+  "s": {
+   "ar": "IDSC — صافي الاستثمار الأجنبي المباشر في مصر",
+   "en": "IDSC — Net FDI in Egypt"
+  }
+ },
+ {
+  "id": 55,
+  "section": "growth",
+  "t": {
+   "ar": "معدل الاستثمار كنسبة من الناتج المحلي: تقلب التغير السنوي وأكبر قفزة",
+   "en": "Investment rate (% of GDP): volatility of annual change and the largest jump"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "الانحراف المعياري للتغير السنوي (آخر 10 سنوات)",
+     "en": "Std. dev. of annual change (last 10 years)"
+    },
+    "v": "13.1 نقطة مئوية",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "متوسط التغير السنوي",
+     "en": "Mean annual change"
+    },
+    "v": "+0.2%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أكبر قفزة",
+     "en": "Largest single-year move"
+    },
+    "v": "+27.3% في 1988",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الانحراف المعياري = جذر متوسط مربعات انحرافات التغير السنوي عن متوسطها في آخر 10 سنة = 13.1؛ وأكبر قفزة = أقصى قيمة مطلقة للتغير السنوي = +27.3% (1988)",
+   "en": "Std. dev. = square root of the mean squared deviation of annual changes from their mean over the last 10 years = 13.1; largest move = the annual change with the largest absolute value = +27.3% (1988)"
+  },
+  "a": {
+   "ar": "التغير السنوي محسوب بين سنوات متتالية منشورة فقط؛ أي سنة ناقصة تقطع السلسلة ولا تُقدر.",
+   "en": "Annual change is computed only between consecutive published years; a missing year breaks the chain and is not estimated."
+  },
+  "c": {
+   "ar": "تقلب المؤشر 13.1 نقطة مئوية حول متوسط +0.2%، وأكبر تحرك في سنة واحدة كان +27.3% في 1988؛ وهذا يعني أن المسار غير مستقر ويعتمد على صدمات سنوية.",
+   "en": "The indicator varies by 13.1 percentage points around a mean of +0.2%, and its largest one-year move was +27.3% in 1988, so the path is unstable and shock-driven."
+  },
+  "s": {
+   "ar": "IDSC — معدل الاستثمار كنسبة من الناتج المحلي",
+   "en": "IDSC — Investment rate (% of GDP)"
+  }
+ },
+ {
+  "id": 56,
+  "section": "growth",
+  "t": {
+   "ar": "نسبة مساهمة القطاع الخاص في الناتج المحلي: تقلب التغير السنوي وأكبر قفزة",
+   "en": "Private sector share of GDP: volatility of annual change and the largest jump"
+  },
+  "figs": [
+   {
+    "l": {
+     "ar": "الانحراف المعياري للتغير السنوي (آخر 10 سنوات)",
+     "en": "Std. dev. of annual change (last 10 years)"
+    },
+    "v": "4.0 نقطة مئوية",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "متوسط التغير السنوي",
+     "en": "Mean annual change"
+    },
+    "v": "+2.9%",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   },
+   {
+    "l": {
+     "ar": "أكبر قفزة",
+     "en": "Largest single-year move"
+    },
+    "v": "+11.0% في 2026",
+    "n": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  ],
+  "f": {
+   "ar": "الانحراف المعياري = جذر متوسط مربعات انحرافات التغير السنوي عن متوسطها في آخر 10 سنة = 4.0؛ وأكبر قفزة = أقصى قيمة مطلقة للتغير السنوي = +11.0% (2026)",
+   "en": "Std. dev. = square root of the mean squared deviation of annual changes from their mean over the last 10 years = 4.0; largest move = the annual change with the largest absolute value = +11.0% (2026)"
+  },
+  "a": {
+   "ar": "التغير السنوي محسوب بين سنوات متتالية منشورة فقط؛ أي سنة ناقصة تقطع السلسلة ولا تُقدر.",
+   "en": "Annual change is computed only between consecutive published years; a missing year breaks the chain and is not estimated."
+  },
+  "c": {
+   "ar": "تقلب المؤشر 4.0 نقطة مئوية حول متوسط +2.9%، وأكبر تحرك في سنة واحدة كان +11.0% في 2026؛ وهذا يعني أن المسار مستقر نسبيًا.",
+   "en": "The indicator varies by 4.0 percentage points around a mean of +2.9%, and its largest one-year move was +11.0% in 2026, so the path is relatively stable."
+  },
+  "s": {
+   "ar": "IDSC — نسبة مساهمة القطاع الخاص في الناتج المحلي",
+   "en": "IDSC — Private sector share of GDP"
+  }
+ }
+]
