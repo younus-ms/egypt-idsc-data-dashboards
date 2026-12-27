@@ -1,5 +1,8 @@
 # لوحات مؤشرات مصر (IDSC) — Egypt IDSC data dashboards
 
+**أسئلة يجيبها:** أي المؤشرات توقفت عن التحديث؟ وأين تختلف الأرقام عن المصدر الأصلي؟
+**Questions it answers:** Which indicators stopped updating, and where do the figures disagree with the original source?
+
 > **البيانات غير مضمّنة في هذا المستودع** — ترخيص المصدر لا يسمح بإعادة توزيع البيانات. الكود وسكربتات البناء والتحليلات موجودة كاملة، وطريقة تنزيل البيانات من المصدر مشروحة في قسم تحديث البيانات أدناه.
 > **The data is not included in this repository** — the source licence does not permit redistribution. The code, build scripts and analyses are complete; how to fetch the data yourself is described in the data-refresh section below.
 
@@ -78,3 +81,17 @@ All content belongs to IDSC and, under its published usage policy (https://idsc.
 - The health governorate service is empty on IDSC's server (zero rows).
 - International indices are a single observation each, not time series.
 - Nine governorate indicators were excluded because the source publishes two different values for the same governorate-year with no label telling them apart.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 build/app_css.py` بعد تنزيل البيانات من المصدر.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 build/app_css.py` to run after fetching the data from the source.
